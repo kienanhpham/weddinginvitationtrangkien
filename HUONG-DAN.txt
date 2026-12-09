@@ -1,0 +1,12 @@
+THIỆP CƯỚI TRUNG KIÊN & MINH TRANG — HƯỚNG DẪN NHANH
+
+1. Đưa lên mạng: giải nén, kéo CẢ THƯ MỤC lên Netlify (app.netlify.com/drop).
+2. Ảnh thật: thay các file trong thư mục img/ GIỮ NGUYÊN TÊN
+   (photo-main.jpg = ảnh SAVE THE DATE; album-1.jpg ... album-8.jpg = album).
+3. Nhạc nền: bỏ file vào audio/ với tên nhac.mp3 (hoặc nhac.mp4).
+4. Sửa thông tin (giờ, địa chỉ, lịch trình, tài khoản mừng cưới, email):
+   mở js/app.js, sửa khối "const C" ở đầu file.
+   Mã QR mừng cưới: đặt img/qr-nhatrai.png và img/qr-nhagai.png.
+5. Nhận lời chúc + RSVP qua Gmail: lần gửi đầu tiên, FormSubmit sẽ gửi một email
+   xác nhận tới kiennguyenlulu@gmail.com. Bấm xác nhận thì sau đó mới nhận được.
+6. Cánh hoa sen: css/petals.css + js/petals.js (độc lập, tự tắt nếu máy bật "giảm chuyển động").
